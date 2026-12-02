@@ -11,6 +11,15 @@ Participated in fiber-optic installation, fusion splicing and optical connectivi
 |---|---|
 | ![Fusion splicing](fiber-splicing.jpg) | ![Fiber tools](fiber-tools.jpg) |
 
+
+### Fieldwork gallery
+
+<img src="project-1-fieldwork-02.jpg" width="290" alt="Fieldwork photo 1">
+<img src="project-1-fieldwork-03.jpg" width="290" alt="Fieldwork photo 2">
+<img src="project-1-fieldwork-04.jpg" width="290" alt="Fieldwork photo 3">
+<img src="project-1-fieldwork-05.jpg" width="290" alt="Fieldwork photo 4">
+<img src="project-1-fieldwork-06.jpg" width="290" alt="Fieldwork photo 5">
+
 ## 2. Office Network Infrastructure & Structured Cabling
 Assisted with structured cabling, RJ-45 termination, network outlets, patch panels, switch connectivity, rack organization and cable testing.
 
@@ -18,12 +27,26 @@ Assisted with structured cabling, RJ-45 termination, network outlets, patch pane
 |---|---|
 | ![Office cabling](office-cabling.jpg) | ![Installation tools](installation-tools.jpg) |
 
+
+### Fieldwork gallery
+
+<img src="project-2-fieldwork-01.jpg" width="290" alt="Fieldwork photo 1">
+<img src="project-2-fieldwork-03.jpg" width="290" alt="Fieldwork photo 2">
+<img src="project-2-fieldwork-04.jpg" width="290" alt="Fieldwork photo 3">
+
 ## 3. Network Troubleshooting & Fault Repair
 Participated in cable tracing, fault diagnosis, cable repair and connectivity verification.
 
 | Cable testing | Repair tools |
 |---|---|
 | ![Cable testing](cable-testing.jpg) | ![Repair tools](repair-tools.jpg) |
+
+
+### Fieldwork gallery
+
+<img src="project-3-fieldwork-01.jpg" width="290" alt="Fieldwork photo 1">
+<img src="project-3-fieldwork-02.jpg" width="290" alt="Fieldwork photo 2">
+<img src="project-3-fieldwork-03.jpg" width="290" alt="Fieldwork photo 3">
 
 ### Additional networking equipment
 <img src="network-tools.jpg" width="420" alt="Network tools">
